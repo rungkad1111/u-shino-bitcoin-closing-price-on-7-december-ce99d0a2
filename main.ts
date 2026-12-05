@@ -20,8 +20,9 @@
 //   - One sentence of reasoning names three checkable levels ($44,363,
 //     $45,000, $41,334) and the mechanism (stall under the bounce high).
 //   - Length is inside the gate (1-240 characters, UTF-8, not only
-//     whitespace). No trailing newline is written, so the file holds exactly
-//     the text's bytes.
+//     whitespace): verified 164 characters, no trailing newline, so the file
+//     holds exactly the text's bytes. Running main.ts twice into two
+//     directories produces byte-identical entry.txt (deterministic).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
